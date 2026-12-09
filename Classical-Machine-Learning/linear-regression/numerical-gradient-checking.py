@@ -48,3 +48,11 @@ def numerical_gradient_check(f, x, analytical_grad, epsilon=1e-7):
         relative_error = numerator / denominator
         
     return numerical_grad, float(relative_error)
+
+# 'f', 'x' ve 'analytical_grad'; sırasıyla test edilecek amaç fonksiyonunu, türevin hesaplanacağı noktayı ve analitik olarak bulunan gradyan vektörünü temsil eder.
+# Fonksiyon, 'x' noktasının her bir boyutunda çok küçük adımlar (epsilon) atarak Merkezi Sonlu Farklar yöntemiyle gerçek sayısal gradyanı hesaplar,
+# ardından bu sonucu analitik gradyan ile kıyaslayarak sayısal gradyan dizisini ve aralarındaki bağıl hatayı (relative error) döndürür.
+
+# 'f', 'x', and 'analytical_grad' represent the scalar objective function, the evaluation point, and the analytically computed gradient vector, respectively.
+# The function approximates the true numerical gradient using the centered finite difference method by perturbing each dimension of 'x' by a small epsilon,
+# and returns a tuple containing the numerical gradient array and the normalized relative error compared to the analytical gradient.
