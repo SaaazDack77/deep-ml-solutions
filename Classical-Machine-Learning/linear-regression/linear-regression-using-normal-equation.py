@@ -1,21 +1,20 @@
-import numpy as np
-def linear_regression_normal_equation(X: list[list[float]], y: list[float]) -> list[float]:
+#def linear_regression_normal_equation(X: list[list[float]], y: list[float]) -> list[float]:
     # Your code here, make sure to round
 
-    X = np.array(X)
-    y = np.array(y)
+    #X = np.array(X)
+    #y = np.array(y)
     
-    X_T = X.T
+    #X_T = X.T
     
-    X_T_X = X_T @ X
+    #X_T_X = X_T @ X
     
-    X_T_X_inv = np.linalg.inv(X_T_X)
+    #X_T_X_inv = np.linalg.inv(X_T_X)
     
-    X_T_y = X_T @ y
+    #X_T_y = X_T @ y
     
-    theta = np.round(X_T_X_inv @ X_T_y, 4).tolist()
+    #theta = np.round(X_T_X_inv @ X_T_y, 4).tolist()
 
-    return theta
+    #return theta
 
 # 'X' ve 'y', düzlemdeki veri noktalarının konumlarını ve hedef değerlerini temsil eder ('X' girdileri, 'y' ise gerçek sonuçları tutar).
 # Fonksiyon, bu noktaların tam ortasından geçerek aralarındaki hata payını en aza indiren en uygun düz çizginin eğimini ve başlangıç noktasını
